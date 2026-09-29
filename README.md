@@ -1,3 +1,5 @@
+> **Not part of Ghost.** This is a copy of Google's OSS Rebuild, reproducible-build attestations for package ecosystems, kept for reference. It is not installed on a Ghost box.
+
 # [OSS Rebuild](https://oss-rebuild.dev/)
 
 [![Docs](https://img.shields.io/badge/📖%20Docs-docs.oss--rebuild.dev-informational)](https://docs.oss-rebuild.dev/)
