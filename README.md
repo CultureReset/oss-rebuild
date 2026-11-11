@@ -1,3 +1,14 @@
+> **CultureReset fork of [google/oss-rebuild](https://github.com/google/oss-rebuild).** Securing open-source package ecosystems by originating, validating, and augmenting build attestations.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/google/oss-rebuild).
+>
+> The upstream README follows unchanged.
+
+---
+
 # [OSS Rebuild](https://oss-rebuild.dev/)
 
 [![Docs](https://img.shields.io/badge/📖%20Docs-docs.oss--rebuild.dev-informational)](https://docs.oss-rebuild.dev/)
