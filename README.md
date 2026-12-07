@@ -1,11 +1,23 @@
-> **CultureReset fork of [google/oss-rebuild](https://github.com/google/oss-rebuild).** Securing open-source package ecosystems by originating, validating, and augmenting build attestations.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/google/oss-rebuild).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[google/oss-rebuild](https://github.com/google/oss-rebuild)** (default branch `main`). Upstream describes itself as: Securing open-source package ecosystems by originating, validating, and augmenting build attestations.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `56bbb63` (2026-09-22). Upstream `main` now has 473 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/google/oss-rebuild).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `42de87f` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+### Other CultureReset branches
+
+These branches on this copy have CultureReset-style names. They are not the default branch and were not reviewed for this README: `claude/repo-code-analysis-y4n1k7`.
+
+The upstream README follows unchanged.
 
 ---
 
